@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Montserrat+Alternates:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap'); 
+/* Selector: Elemento html que quiero modificar
+Propiedad: lo que quiero modificar
+Valor:como quiero modificar*/
+/* selector{
+    propiedad:valor;
+}*/
+*{
+    margin: 0;
+    padding: 0;
+}
+html{
+    font-size: 62,5%;
+}
+body{
+    background-color: #fdfaf6;
+}
+header{
+    color:#0F1012;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px;
+}
+h1, h2, h3, h4, h5, h6{
+    font-family:"Montserrat Alternates", sans-serif;
+}
+h1{
+    font-size: 4rem;
+}
+h2{
+    font-size: 3rem;
+}
+h3{
+    font-size: 2rem;
+}
+p{
+    font-family: "Hind Siliguri", sans-serif;
+    font-size: 1.2rem;
+}
+nav{
+    font-family: "Hind Siliguri", sans-serif;
+}
+ul{
+    list-style: none;
+}
+nav ul{
+    display: flex;
+    flex-direction: row;
+}
+nav ul li{
+    margin-left: 30px;
+}
+a{
+    text-decoration: none;
+    color: #0F1012;
+}
+.imgbannerindex{
+    width:100%;
+}
+.novedadesIndex{
+    margin: 50px 0;
+}
+.novedadesIndex h2{
+    text-align: end;
+}
+.novedadesIndex div{
+    display: flex;
+    flex-direction: row;
+}
+.novedadesIndex article{
+    border: solid 1px #0F1012;
+    border-radius: 30px;
+    padding: 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 30px;
+}
+.novedadesIndex img{
+    width: 70%;
+    border-radius: 30px;
+}
+
+.btnIndex{
+    background-color:#8EBEDA;
+    font-family: "hind siliguri", sans-serif;
+    border: solid #0F1012 1px;
+    font-size: 1.2rem;
+    padding: 10px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+.ofertasIndex{
+    display: flex;
+    flex-direction: column;
+    color: #fdfaf6;
+    background-color: #0F1012;
+}
+
+footer{
+    font-family: "Hind Siliguri", sans-serif;
+    background-color: #0F1012;
+    color: #fdfaf6;
+}
+footer a{
+    color: #fdfaf6;
+}
+.newsletterFooter{
+    background-color:#8EBEDA;
+    color: #0F1012;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+.newsletterFooter p{
+    font-size: 1.5rem;
+}
+.newsletterFooter p span{
+    font-weight: 600;
+}
+.newsletterFooter a{
+    border: inset #0F1012 3px;
+    background-color: #fdfaf6;
+    font-size: 1.5rem;
+    padding: 3px 10px;
+    border-radius: 10px;
+    color: #0F1012;
+    margin: 0 15px;
+    font-weight: lighter;
+}
+.navFooter{
+    display: flex;
+    padding: 61px;
+    justify-content: center;
+}
+.copyrightFooter{
+    text-align: center;
+}
+
+.gridPadre{
+    height: 100vh;
+    border: solid 10px black;
+    display: grid;
+    grid-template-columns: 50%;
+    grid-template-rows:repeat(6, 1fr);
+    gap: 10px;
+}
+
+.gridPadre div{
+    background-color: greenyellow;
+}
+.explicacionBootstrap{
+    border:solid 3px black;
+    height:500px;
+}
